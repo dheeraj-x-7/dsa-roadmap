@@ -1,4 +1,4 @@
-HEAD
+
 # dsa-roadmap
 
 # DSA Roadmap
@@ -7,14 +7,19 @@ HEAD
 
 - ✅ Two Sum 
 - ✅ Maximum Consecutive Ones (Array Traversal)
+- ✅ contains Duplicates
+- ✅ Move Zeros
+- ✅ Remove Duplicates
+- ✅ Best time to buy and sell stock I
+- ✅ Square of Sorted Array
 
 ## Strings
 
-- ⏳ Coming Soon
+- ✅ Valid Palindrome
 
 ## Linked List
 
 - ⏳ Coming Soon
 
-Problems Solved: 2
-f1cdf1d (Solve basic array problems in java)
+Problems Solved: 8
+
