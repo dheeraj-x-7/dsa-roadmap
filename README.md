@@ -7,7 +7,7 @@
 
 - ✅ Two Sum 
 - ✅ Maximum Consecutive Ones (Array Traversal)
-- ✅ contains Duplicates
+- ✅ Contains Duplicates
 - ✅ Move Zeros
 - ✅ Remove Duplicates
 - ✅ Best time to buy and sell stock I
@@ -16,10 +16,15 @@
 ## Strings
 
 - ✅ Valid Palindrome
+  
+## Hashing
+- ✅ Contains Duplicates
+- ✅ First Unique Character in String
+- ✅ Valid Anagram
 
 ## Linked List
 
 - ⏳ Coming Soon
 
-Problems Solved: 8
+Problems Solved: 10
 
