@@ -1,6 +1,4 @@
 
-# dsa-roadmap
-
 # DSA Roadmap
 
 ## Arrays
@@ -21,10 +19,16 @@
 - ✅ Contains Duplicates
 - ✅ First Unique Character in String
 - ✅ Valid Anagram
+- ✅ Roman To Integer 
+
+## Sliding Window
+- ✅ Maximum Average Subarray I
+- ✅ Maximum Number of Vowels in a Substring of Given Length
+- ✅ Find All Anagrams in a String
 
 ## Linked List
 
 - ⏳ Coming Soon
 
-Problems Solved: 10
+Problems Solved: 15
 
